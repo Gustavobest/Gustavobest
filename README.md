@@ -56,7 +56,7 @@ Soy estudiante de Desarrollo de Sistemas en Lima, Perú, y me estoy especializan
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-**Repository Statistics**
+## Repository Statistics
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Gustavobest&show_icons=true&theme=dark&include_all_commits=true&hide_border=false"/>
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavobest&layout=compact&theme=dark&langs_count=6"/>
