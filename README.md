@@ -1,46 +1,53 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9ff,100:92fe9d&height=220&section=header&text=Gustavo%20%F0%9F%9A%80&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9ff,100:92fe9d&height=200&section=header&text=Gustavo%20Quiroz&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot&descAlignY=58"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&center=true&vCenter=true&width=800&lines=Backend+Developer;Java+%7C+Spring+Boot;REST+API+Developer;Software+Development+Student"/>
+  <a href="https://www.linkedin.com/in/gustavo-diego-quiroz-b22753373/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://gustavobest.github.io/PortafolioGustavo/">
+    <img src="https://img.shields.io/badge/Portafolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
 </p>
 
----
+## 👨‍💻 Sobre mí
 
-## 👨‍💻 About Me
+Soy estudiante de Desarrollo de Sistemas en Lima, Perú, y me estoy especializando en **desarrollo backend con Java y Spring Boot**. Construyo APIs REST con autenticación, persistencia de datos y una arquitectura por capas ordenada, y estoy aprendiendo a desplegarlas con Docker.
 
-```yaml
-Name: Gustavo
-Country: Peru 🇵🇪
-Role: Backend Developer (Student)
-
-Currently:
-  - Building Hotel Management System
-  - Learning Spring Boot
-  - Practicing REST APIs
-
-Goals:
-  - First Backend Developer Job
-  - Master Backend Development
-  - Learn Docker & Security
-  - Improve System Design
-```
+🎯 **Busco:** mi primera oportunidad (prácticas o puesto junior) como Backend Developer.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,postman,maven,idea,docker" />
-</p>
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Herramientas**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+
+**Prácticas:** APIs REST · patrón DTO · manejo de excepciones · arquitectura por capas
 
 ---
 
-## ⚡ GitHub Streak
+## 🚀 En lo que estoy trabajando
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Gustavobest&theme=tokyonight"/>
-</p>
+- **Hotel Management System:** API REST para gestionar usuarios, habitaciones y reservas (repo fijado abajo).
+- **Hakup:** [una línea sobre qué es y qué stack usa]
+- 🌱 **Aprendiendo ahora:** Docker en despliegue, testing (JUnit y Mockito) y diseño de sistemas.
 
 ---
+
+<h3 align="center">Code • Learn • Build • Repeat 🚀</h3>
