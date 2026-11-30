@@ -38,7 +38,7 @@ Motto:
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,postman,maven,idea,docker" />
