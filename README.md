@@ -1,22 +1,16 @@
-<!-- 🌊 HEADER ANIMADO -->
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9ff,100:92fe9d&height=220&section=header&text=Gustavo%20%F0%9F%9A%80&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=1000&center=true&vCenter=true&width=800&lines=Backend+Developer;Java+%7C+Spring+Boot;REST+API+Developer;Software+Development+Student;Always+Improving+🚀"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gustavobest&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&center=true&vCenter=true&width=800&lines=Backend+Developer;Java+%7C+Spring+Boot;REST+API+Developer;Software+Development+Student"/>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-```yaml id="g7k2lm"
+```yaml
 Name: Gustavo
 Country: Peru 🇵🇪
 Role: Backend Developer (Student)
@@ -31,14 +25,11 @@ Goals:
   - Master Backend Development
   - Learn Docker & Security
   - Improve System Design
-
-Motto:
-  "Code. Learn. Improve. Repeat."
 ```
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,postman,maven,idea,docker" />
@@ -46,90 +37,32 @@ Motto:
 
 ---
 
-## 🔥 GitHub Stats
-
-<p align="center">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=Gustavobest&show_icons=true&theme=tokyonight"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavobest&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
 ## ⚡ GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gustavobest&theme=tokyonight"/>
-</p>
-
----
-
-## 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gustavobest&theme=tokyo-night"/>
-</p>
-
----
-
-## 🐍 Snake Animation
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Gustavobest/Gustavobest/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gustavobest&show_icons=true&theme=tokyonight"/>
+  <img src="https://streak-stats.demolab.com/?user=Gustavobest&theme=tokyonight"/>
 </p>
 
 ---
 
 ## 🏨 Featured Project
 
-### Hotel Management System
+### [Hotel Management System](https://github.com/Gustavobest/springboot-hotel-management-system)
 
-✔ User Management
-✔ Room Management
-✔ Reservation System
-✔ DTO Pattern
-✔ Exception Handling
-✔ REST API
-✔ Spring Boot + JPA + MySQL
+REST API para gestionar usuarios, habitaciones y reservas de un hotel.
+
+- User, Room and Reservation management
+- DTO pattern and centralized exception handling
+- **Stack:** Java, Spring Boot, JPA, MySQL
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/Gustavobest">
-  <img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/gustavo-diego-quiroz-b22753373/">
-  <img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:gustavodiego550@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
+  <a href="https://www.linkedin.com/in/gustavo-diego-quiroz-b22753373/">
+    <img src="https://skillicons.dev/icons?i=linkedin"/>
+  </a>
 </p>
 
----
-
-<!-- 🌊 FOOTER ANIMADO -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:92fe9d,100:00c9ff&height=150&section=footer"/>
-</p>
-
-<h3 align="center">
-🔥 Code • Learn • Build • Repeat 🚀
-</h3>
+<h3 align="center">Code • Learn • Build • Repeat 🚀</h3>
