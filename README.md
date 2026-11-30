@@ -45,17 +45,6 @@ Goals:
 
 ---
 
-## 🏨 Featured Project
-
-### [Hotel Management System](https://github.com/Gustavobest/springboot-hotel-management-system)
-
-REST API para gestionar usuarios, habitaciones y reservas de un hotel.
-
-- User, Room and Reservation management
-- DTO pattern and centralized exception handling
-- **Stack:** Java, Spring Boot, JPA, MySQL
-
----
 
 ## 🌐 Connect With Me
 
