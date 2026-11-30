@@ -44,14 +44,3 @@ Goals:
 </p>
 
 ---
-
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gustavo-diego-quiroz-b22753373/">
-    <img src="https://skillicons.dev/icons?i=linkedin"/>
-  </a>
-</p>
-
-<h3 align="center">Code • Learn • Build • Repeat 🚀</h3>
